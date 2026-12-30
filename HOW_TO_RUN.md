@@ -27,9 +27,20 @@ Follow these steps to start the AI Image Detector locally and expose it over HTT
 
 ## Every Time You Start the Website
 
-You need **two PowerShell windows** running at the same time.
+### Option A: One-Click Launch (Recommended)
+1. Open **File Explorer** and go to `C:\ai_detector`.
+2. **Double-click `Launch AI Detector.bat`** — it automatically opens both the server window and the Ngrok tunnel window.
+3. Open Chrome on any phone, tablet, or laptop and go to:
+   `https://magnitude-uniformly-collage.ngrok-free.dev`
+   *(Click **Visit Site** if Ngrok shows its one-time preview screen.)*
 
-### Step 1: Start the AI Image Detector (PowerShell Window 1)
+*(On this PC only, you can also open `http://127.0.0.1:8000`.)*
+
+---
+
+### Option B: Manual Launch (Two PowerShell Windows)
+
+#### Step 1: Start the AI Image Detector (PowerShell Window 1)
 ```powershell
 cd c:\ai_detector
 .\venv\Scripts\python.exe run.py
@@ -39,7 +50,7 @@ Wait until you see:
 
 *(Leave this window open.)*
 
-### Step 2: Start the Public Domain Tunnel (PowerShell Window 2)
+#### Step 2: Start the Public Domain Tunnel (PowerShell Window 2)
 ```powershell
 ngrok http --domain=magnitude-uniformly-collage.ngrok-free.dev 8000
 ```
@@ -48,10 +59,9 @@ Wait until you see:
 
 *(Leave this window open too.)*
 
-### Step 3: Open the Website in Chrome (Any Device)
+#### Step 3: Open the Website in Chrome (Any Device)
 - **From any phone, tablet, or laptop:** Open Chrome and go to:
   `https://magnitude-uniformly-collage.ngrok-free.dev`
-  *(Click **Visit Site** if Ngrok shows its one-time preview screen.)*
 - **On this PC only (without Ngrok):** Open `http://127.0.0.1:8000` in Chrome.
 
 ---
