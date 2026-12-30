@@ -1,0 +1,121 @@
+model,truth,file,result,score
+public model,ai,1c41893e-65d5-40e8-a13d-a336209a5e90.webp,AI-GENERATED,0.97
+public model,ai,4e3ec2b2-a9f4-4b2d-b0e4-05579eb8ad38.webp,AI-GENERATED,1.0
+public model,ai,67c34ad1-bc5b-4284-805d-5ef17bd5e2de.png,AI-GENERATED,1.0
+public model,ai,6877a763-163f-4020-8da5-35ba6cbfdeed.png,AI-GENERATED,1.0
+public model,ai,8fbb7644-4f18-4f3f-93e6-98d76436e6cd.png,AI-GENERATED,0.918
+public model,ai,8YxWivC4stFXN1OLheRm--0--AjSWk.jpg,AI-GENERATED,0.994
+public model,ai,9ae25ee5-8bf8-43c1-af5b-9f468d50a8a9.png,AI-GENERATED,1.0
+public model,ai,A ceramic cup of freshly brewed  152028 NdM.png,AI-GENERATED,1.0
+public model,ai,ai1.webp,AI-GENERATED,0.999
+public model,ai,architecture-an-old-japanese-wooden-house-surround.webp,REAL,0.025
+public model,ai,b29243a3-22ae-47e4-9105-48f1619f79b6.webp,AI-GENERATED,0.998
+public model,ai,c6a50e55-2b16-4553-aca3-37ab0ff54bef.webp,AI-GENERATED,1.0
+public model,ai,c8fd419b-81b6-4988-8bee-47b5f3fcb649.png,AI-GENERATED,1.0
+public model,ai,craft-1-fast_A_gigantic_floating_island_suspended_above_a_vast_ocean_of_clouds_waterfalls_flo-0.jpg,AI-GENERATED,1.0
+public model,ai,craft-1-fast_An_enchanted_ancient_forest_containing_enormous_twisted_trees_with_softly_glowin-0.jpg,AI-GENERATED,1.0
+public model,ai,craft-1-fast_An_enormous_abandoned_stone_temple_hidden_inside_a_dense_jungle_ancient_stairs_c-0.jpg,AI-GENERATED,0.999
+public model,ai,craft-1-fast_An_original_futuristic_Asian-inspired_megacity_at_night_towering_skyscrapers_ele-0.jpg,AI-GENERATED,0.997
+public model,ai,craft-1-fast_An_unexplored_alien_planet_with_unusual_purple_rock_formations_enormous_ringed_p-0.jpg,AI-GENERATED,1.0
+public model,ai,daily-life-a-fisherman-repairing-a-traditional-fis.webp,AI-GENERATED,0.687
+public model,ai,df02f609-2acf-4c59-88bb-e8ecc96d365e.webp,AI-GENERATED,1.0
+public model,ai,f11cb889-259a-4153-96c5-e489d3cf63b0.webp,AI-GENERATED,1.0
+public model,ai,f7baea2f-78b8-4ea8-85b6-1ee95c9466c4.webp,AI-GENERATED,0.998
+public model,ai,FWb3sJLEjnCACx3MsKog--0--LIF_P.jpg,AI-GENERATED,0.997
+public model,ai,gz0c23DH4X14x1hLiwcv--0--A8-Lo.jpg,AI-GENERATED,1.0
+public model,ai,nature-a-close-up-photograph-of-a-tiny-green-tree.webp,UNCERTAIN,0.54
+public model,ai,OJUYbh3oNpIhI5Q43OA5--0--uGVf4.jpg,AI-GENERATED,0.991
+public model,ai,oQfJsEe6RVyHD9zWz0at--0--3QG40.jpg,AI-GENERATED,0.692
+public model,ai,playground.jfif,AI-GENERATED,1.0
+public model,ai,transportation-a-vintage-red-steam-locomotive-cros.webp,REAL,0.004
+public model,ai,wildlife-a-rare-white-peacock-standing-beside-a-sm.webp,AI-GENERATED,0.883
+public model,real,20260303_143335.jpg,REAL,0.021
+public model,real,20260501_181924.jpg,REAL,0.002
+public model,real,20260501_182036.jpg,REAL,0.0
+public model,real,20260829_090053.jpg,REAL,0.027
+public model,real,20260829_091210.jpg,UNCERTAIN,0.335
+public model,real,20261104_141958.jpg,REAL,0.003
+public model,real,20261107_132038.jpg,AI-GENERATED,0.787
+public model,real,20261108_074805.jpg,REAL,0.002
+public model,real,20261121_101627.jpg,REAL,0.003
+public model,real,20261121_102531.jpg,REAL,0.024
+public model,real,20261126_223716.jpg,REAL,0.019
+public model,real,20261130_190837.jpg,REAL,0.003
+public model,real,20261201_150314.jpg,REAL,0.0
+public model,real,20261201_150321.jpg,REAL,0.029
+public model,real,20261211_153432.jpg,REAL,0.005
+public model,real,20261228_163105.jpg,AI-GENERATED,0.98
+public model,real,20261228_165338.jpg,REAL,0.0
+public model,real,20261228_165355.jpg,REAL,0.002
+public model,real,20261228_173737.jpg,REAL,0.0
+public model,real,20261228_194000.jpg,REAL,0.0
+public model,real,image-1798100214749.jpg,REAL,0.002
+public model,real,IMG-20260725-WA0001.jpg,REAL,0.002
+public model,real,IMG-20260809-WA0008.jpg,REAL,0.0
+public model,real,IMG-20261125-WA0004.jpg,UNCERTAIN,0.634
+public model,real,IMG-20261125-WA0006.jpg,REAL,0.0
+public model,real,IMG-20261202-WA0037.jpg,UNCERTAIN,0.272
+public model,real,IMG-20261202-WA0050.jpg,AI-GENERATED,0.846
+public model,real,IMG-20261202-WA0077.jpg,REAL,0.023
+public model,real,IMG-20261222-WA0002.jpg,REAL,0.004
+public model,real,IMG-20261222-WA0007.jpg,REAL,0.001
+my version 3,ai,1c41893e-65d5-40e8-a13d-a336209a5e90.webp,UNCERTAIN,0.306
+my version 3,ai,4e3ec2b2-a9f4-4b2d-b0e4-05579eb8ad38.webp,REAL,0.011
+my version 3,ai,67c34ad1-bc5b-4284-805d-5ef17bd5e2de.png,UNCERTAIN,0.587
+my version 3,ai,6877a763-163f-4020-8da5-35ba6cbfdeed.png,UNCERTAIN,0.205
+my version 3,ai,8fbb7644-4f18-4f3f-93e6-98d76436e6cd.png,REAL,0.043
+my version 3,ai,8YxWivC4stFXN1OLheRm--0--AjSWk.jpg,UNCERTAIN,0.184
+my version 3,ai,9ae25ee5-8bf8-43c1-af5b-9f468d50a8a9.png,REAL,0.008
+my version 3,ai,A ceramic cup of freshly brewed  152028 NdM.png,UNCERTAIN,0.426
+my version 3,ai,ai1.webp,REAL,0.033
+my version 3,ai,architecture-an-old-japanese-wooden-house-surround.webp,REAL,0.004
+my version 3,ai,b29243a3-22ae-47e4-9105-48f1619f79b6.webp,REAL,0.012
+my version 3,ai,c6a50e55-2b16-4553-aca3-37ab0ff54bef.webp,REAL,0.005
+my version 3,ai,c8fd419b-81b6-4988-8bee-47b5f3fcb649.png,UNCERTAIN,0.328
+my version 3,ai,craft-1-fast_A_gigantic_floating_island_suspended_above_a_vast_ocean_of_clouds_waterfalls_flo-0.jpg,REAL,0.066
+my version 3,ai,craft-1-fast_An_enchanted_ancient_forest_containing_enormous_twisted_trees_with_softly_glowin-0.jpg,UNCERTAIN,0.196
+my version 3,ai,craft-1-fast_An_enormous_abandoned_stone_temple_hidden_inside_a_dense_jungle_ancient_stairs_c-0.jpg,REAL,0.054
+my version 3,ai,craft-1-fast_An_original_futuristic_Asian-inspired_megacity_at_night_towering_skyscrapers_ele-0.jpg,REAL,0.054
+my version 3,ai,craft-1-fast_An_unexplored_alien_planet_with_unusual_purple_rock_formations_enormous_ringed_p-0.jpg,UNCERTAIN,0.548
+my version 3,ai,daily-life-a-fisherman-repairing-a-traditional-fis.webp,REAL,0.083
+my version 3,ai,df02f609-2acf-4c59-88bb-e8ecc96d365e.webp,REAL,0.007
+my version 3,ai,f11cb889-259a-4153-96c5-e489d3cf63b0.webp,REAL,0.045
+my version 3,ai,f7baea2f-78b8-4ea8-85b6-1ee95c9466c4.webp,REAL,0.067
+my version 3,ai,FWb3sJLEjnCACx3MsKog--0--LIF_P.jpg,REAL,0.052
+my version 3,ai,gz0c23DH4X14x1hLiwcv--0--A8-Lo.jpg,UNCERTAIN,0.328
+my version 3,ai,nature-a-close-up-photograph-of-a-tiny-green-tree.webp,UNCERTAIN,0.682
+my version 3,ai,OJUYbh3oNpIhI5Q43OA5--0--uGVf4.jpg,REAL,0.034
+my version 3,ai,oQfJsEe6RVyHD9zWz0at--0--3QG40.jpg,UNCERTAIN,0.431
+my version 3,ai,playground.jfif,UNCERTAIN,0.247
+my version 3,ai,transportation-a-vintage-red-steam-locomotive-cros.webp,REAL,0.041
+my version 3,ai,wildlife-a-rare-white-peacock-standing-beside-a-sm.webp,REAL,0.033
+my version 3,real,20260303_143335.jpg,UNCERTAIN,0.189
+my version 3,real,20260501_181924.jpg,REAL,0.028
+my version 3,real,20260501_182036.jpg,REAL,0.069
+my version 3,real,20260829_090053.jpg,AI-GENERATED,0.91
+my version 3,real,20260829_091210.jpg,REAL,0.002
+my version 3,real,20261104_141958.jpg,AI-GENERATED,0.94
+my version 3,real,20261107_132038.jpg,UNCERTAIN,0.449
+my version 3,real,20261108_074805.jpg,UNCERTAIN,0.491
+my version 3,real,20261121_101627.jpg,UNCERTAIN,0.163
+my version 3,real,20261121_102531.jpg,AI-GENERATED,0.873
+my version 3,real,20261126_223716.jpg,UNCERTAIN,0.407
+my version 3,real,20261130_190837.jpg,UNCERTAIN,0.163
+my version 3,real,20261201_150314.jpg,REAL,0.01
+my version 3,real,20261201_150321.jpg,REAL,0.004
+my version 3,real,20261211_153432.jpg,REAL,0.016
+my version 3,real,20261228_163105.jpg,UNCERTAIN,0.303
+my version 3,real,20261228_165338.jpg,REAL,0.018
+my version 3,real,20261228_165355.jpg,UNCERTAIN,0.385
+my version 3,real,20261228_173737.jpg,REAL,0.022
+my version 3,real,20261228_194000.jpg,REAL,0.047
+my version 3,real,image-1798100214749.jpg,REAL,0.006
+my version 3,real,IMG-20260725-WA0001.jpg,REAL,0.029
+my version 3,real,IMG-20260809-WA0008.jpg,REAL,0.012
+my version 3,real,IMG-20261125-WA0004.jpg,AI-GENERATED,0.784
+my version 3,real,IMG-20261125-WA0006.jpg,UNCERTAIN,0.122
+my version 3,real,IMG-20261202-WA0037.jpg,REAL,0.063
+my version 3,real,IMG-20261202-WA0050.jpg,UNCERTAIN,0.217
+my version 3,real,IMG-20261202-WA0077.jpg,REAL,0.002
+my version 3,real,IMG-20261222-WA0002.jpg,REAL,0.042
+my version 3,real,IMG-20261222-WA0007.jpg,REAL,0.005

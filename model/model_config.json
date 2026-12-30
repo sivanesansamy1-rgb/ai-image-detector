@@ -1,0 +1,35 @@
+{
+  "version": "v3",
+  "architecture": "resnet50",
+  "temperature": 1.7440818623939307,
+  "t_real": 0.10429116343627115,
+  "t_ai": 0.7167534113318176,
+  "preprocessing": {
+    "seed": 42,
+    "crop_size": 224,
+    "train_short_side": [
+      256,
+      512
+    ],
+    "eval_short_side": 384,
+    "train_jpeg_probability": 0.9,
+    "jpeg_quality": [
+      50,
+      95
+    ],
+    "train_blur_probability": 0.1,
+    "train_blur_radius": [
+      0.1,
+      1.0
+    ],
+    "horizontal_flip_probability": 0.5,
+    "alpha_background": [
+      255,
+      255,
+      255
+    ],
+    "near_duplicate_distance": 8,
+    "normalization": "none here: tensors are in [0, 1]; the model applies its backbone's mean and std"
+  },
+  "sample_expected_score": 0.9635157344450499
+}

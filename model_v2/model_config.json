@@ -1,0 +1,40 @@
+{
+  "version": "v2",
+  "architecture": "resnet50",
+  "temperature": 1.5568788028296923,
+  "t_real": 0.1799908450977253,
+  "t_ai": 0.861726421153893,
+  "preprocessing": {
+    "seed": 42,
+    "crop_size": 224,
+    "train_short_side": [
+      256,
+      512
+    ],
+    "eval_short_side": 384,
+    "train_jpeg_probability": 0.9,
+    "jpeg_quality": [
+      50,
+      95
+    ],
+    "train_blur_probability": 0.1,
+    "train_blur_radius": [
+      0.1,
+      1.0
+    ],
+    "horizontal_flip_probability": 0.5,
+    "alpha_background": [
+      255,
+      255,
+      255
+    ],
+    "near_duplicate_distance": 8,
+    "normalization": "none here: tensors are in [0, 1]; the model applies its backbone's mean and std"
+  },
+  "sample_expected_score": 0.0018474681916425173,
+  "limitations": [
+    "Web images are often wrongly called AI",
+    "Some generators are often missed",
+    "A result is an estimate, not proof"
+  ]
+}
